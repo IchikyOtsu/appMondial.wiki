@@ -9,8 +9,8 @@ Le client souhaite être plus rapide dans la réservation de ses tables et dans 
 ## Fonctionnalités : 
 Dashboard dans le langage de programmation Python : 
 
-*	Avoir la liste des 26 tables de 4 et de la table de 15. Il y a également un espace "VIP" de 4 tables de 4. 
-*       Il faut pouvoir réserver une table pour un certains nombre de client.
+*Avoir la liste des 26 tables de 4 et de la table de 15. Il y a également un espace "VIP" de 4 tables de 4. 
+* Il faut pouvoir réserver une table pour un certains nombre de client.
 * Pouvoir choisir son type de nourriture : Europe/Asie/ Afrique / Amérique N ou S
 * On doit pouvoir préciser si l'accès doit être PMR ou si on veut réserver une chaise enfant. (3 au total.)
 
