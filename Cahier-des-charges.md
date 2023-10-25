@@ -1,5 +1,6 @@
-# Cahier des charges
-### Client : Monsieur DimSum
+
+## Client : 
+Nom : Monsieur DimSum.
 Le client est un gérant d'un restaurant : "Au libre Maes" "Mondial" à Braine l'alleud. 
 ## Parties prenantes : 
 Le client, notre équipe de developments et les employés du restaurant.
