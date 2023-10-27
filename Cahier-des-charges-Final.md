@@ -50,3 +50,5 @@ Une application en ligne de commande qui permet aux clients d'encoder une réser
 * S4/5 : Phase de développement. 
 * S6 : Démonstration de la version fonctionnelle. 
 * S7 : Phase de déploiement et maintenance.
+### Budget
+L'Estimation du budget est de 10k euro, est pris en compte : le travail de chaque développeur, les logiciels et supports informatique utilisé.
