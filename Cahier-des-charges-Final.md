@@ -40,6 +40,8 @@ Les employés du restaurant sont les utilisateurs principaux de l'application. I
 ## Contraintes
 * Langage de programmation : Python
 * Utilisation exclusivement interne au restaurant
+## MVP
+Une application en ligne de commande qui permet aux clients d'encoder une réservation et d'afficher la liste des réservations existantes. Les informations demandées comprennent le nom de la personne qui réserve, le numéro du client, le type de service demandé, l'heure et la date de réservation des clients, le nombre de personnes attendues, la prise en compte des besoins des personnes à mobilité réduite (PMR) et la présence de bébés.
 ## Gestion du projet : 
 ### Planning : 
 * S1 : Rencontre avec le client, définition du MVP et cahier des charges
