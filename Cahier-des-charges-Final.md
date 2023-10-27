@@ -42,9 +42,9 @@ Les employés du restaurant sont les utilisateurs principaux de l'application. I
 * Utilisation exclusivement interne au restaurant
 ## Gestion du projet : 
 ### Planning : 
-S1 : Rencontre avec le client, définition du MVP et cahier des charges
-S2 : Phase d'analyse et implementation du MPV.
-S3 : Démonstration du MVP au client.
-S4/5 : Développement. 
-S6 : Démonstration de la version fonctionnelle. 
-S7 : Phase de déploiement et maintenance.
+* S1 : Rencontre avec le client, définition du MVP et cahier des charges
+* S2 : Phase d'analyse et implementation du MPV.
+* S3 : Démonstration du MVP au client.
+* S4/5 : Développement. 
+* S6 : Démonstration de la version fonctionnelle. 
+* S7 : Phase de déploiement et maintenance.
