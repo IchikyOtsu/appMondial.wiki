@@ -24,9 +24,9 @@ L'application devra inclure les fonctionnalités suivantes :
    * Présence de chaises pour bébés
 * Interface graphique conviviale
 * Gestion des tables :
-* * 26 tables de 4 personnes
-* * 1 table de 15 personnes
-* * Espace "VIP" avec 4 tables de 4 personnes
+   * 26 tables de 4 personnes
+   * 1 table de 15 personnes
+   * Espace "VIP" avec 4 tables de 4 personnes
 * Choix du type de nourriture : Europe, Asie, Afrique, Amérique du Nord ou du Sud
 * Précision des besoins d'accessibilité PMR et chaises pour bébés
 * Réalisation en Python
