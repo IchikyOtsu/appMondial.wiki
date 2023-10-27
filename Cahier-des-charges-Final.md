@@ -15,8 +15,8 @@ Les utilisateurs finaux de l'outil seront Monsieur Dim Sum et ses employés.
 L'application devra inclure les fonctionnalités suivantes :
 
 * Enregistrement des réservations avec les informations suivantes :
-    Nom du client
-    Numéro du client
+   * Nom du client
+   * Numéro du client
    * Type de service demandé
    * Heure et date de la réservation
    * Nombre de personnes attendues
