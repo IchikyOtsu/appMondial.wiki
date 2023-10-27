@@ -8,18 +8,18 @@ les gens qui ont acces au systeme ne sont que le restaurateur qui a acces sur un
 tout doit etre facile pour le restaurateur , il lui faut aussi un espavce pour mettre des commandes comme un terminale 
 
 
-###1.Introduction 
+#1.Introduction#
 
 Le présent document définit les besoins et les spécifications pour la création d'un système de réservation d'un restaurant du nom de "au bistrot maes mondial" . ce restaurant a besoin d'un interface de cochage pour sélectionné toutes les caractéristique de chaque réservation , toutes les conditions du client ,etc.
 
-###2.Objectif 
+#2.Objectif#
 Crée une interface permetant au restaurateur de sélectionner toutes les info qui souhait assigner a une table , ses caractéristique etc. ce programme contiendra aussi un espace permetant au restaurateur d'utiliser une console pour analyser les reservations.
 
 
-###3.L'Utilisateur 
+#3.L'Utilisateur #
 les personnes pouvant utiliser le programme sont le personnel du restaurant , le programme est sur un seul pc qui est a l'accueil du restaurant 
 
-###4. Spécifications fonctionnelles
+#4. Spécifications fonctionnelles#
 
 
 Le programme doit inclure un interface de visualisation des salles compris dans le resaurant ou il y a sélection toutes ces caractéristique :
@@ -39,15 +39,15 @@ Le programme doit inclure un interface de visualisation des salles compris dans 
 Le programme doit aussi inclure un systeme de console pour voir les reservation actuel.
 
 
-###5. Contrainte
+#5. Contrainte#
 
 le programme doit être facile d'utilisation ce qui veut dire que le programme doit contenir systeme de cochagepour chaque caractéristique et doit être utiliser sur windows .
 
-###6.Maintenance et Hébergement
+#6.Maintenance et Hébergement#
 
  (a définir)
 
-###7.Planning
+#7.Planning#
 
 (a définir)
 
