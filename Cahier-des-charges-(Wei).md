@@ -1,6 +1,6 @@
 # Cahier des charges
 
-##Client
+## Client
 
 Mon client s'appelle Monsieur Dim Sum, il est le patron du restaurant "Au bistro MAES mondial" voisin du restaurant Zen. 
  
