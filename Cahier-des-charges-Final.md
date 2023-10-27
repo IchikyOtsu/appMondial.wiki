@@ -15,13 +15,13 @@ Les utilisateurs finaux de l'outil seront Monsieur Dim Sum et ses employés.
 L'application devra inclure les fonctionnalités suivantes :
 
 * Enregistrement des réservations avec les informations suivantes :
-* * Nom du client
-* * Numéro du client
-* * Type de service demandé
-* * Heure et date de la réservation
-* * Nombre de personnes attendues
-* * Options PMR
-* * Présence de chaises pour bébés
+   * Nom du client
+   * Numéro du client
+   * Type de service demandé
+   * Heure et date de la réservation
+   * Nombre de personnes attendues
+   * Options PMR
+   * Présence de chaises pour bébés
 * Interface graphique conviviale
 * Gestion des tables :
 * * 26 tables de 4 personnes
@@ -40,3 +40,11 @@ Les employés du restaurant sont les utilisateurs principaux de l'application. I
 ## Contraintes
 * Langage de programmation : Python
 * Utilisation exclusivement interne au restaurant
+## Gestion du projet : 
+### Planning : 
+S1 : Rencontre avec le client, définition du MVP et cahier des charges
+S2 : Phase d'analyse et implementation du MPV.
+S3 : Démonstration du MVP au client.
+S4/5 : Développement. 
+S6 : Démonstration de la version fonctionnelle. 
+S7 : Phase de déploiement et maintenance.
