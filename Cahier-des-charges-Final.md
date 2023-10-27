@@ -14,20 +14,29 @@ Les utilisateurs finaux de l'outil seront Monsieur Dim Sum et ses employés.
 ## Fonctionnalités : 
 L'application devra inclure les fonctionnalités suivantes :
 
-> Enregistrement des réservations avec les informations suivantes :
-> Nom du client
-> Numéro du client
-> Type de service demandé
-> Heure et date de la réservation
-> Nombre de personnes attendues
-> Options PMR
-> Présence de chaises pour bébés
-Interface graphique conviviale
-Gestion des tables :
-26 tables de 4 personnes
-1 table de 15 personnes
-Espace "VIP" avec 4 tables de 4 personnes
-Choix du type de nourriture : Europe, Asie, Afrique, Amérique du Nord ou du Sud
-Précision des besoins d'accessibilité PMR et chaises pour bébés
-Réalisation en Python
-Compatibilité avec le système d'exploitation Windows
+* Enregistrement des réservations avec les informations suivantes :
+* * Nom du client
+* * Numéro du client
+* * Type de service demandé
+* * Heure et date de la réservation
+* * Nombre de personnes attendues
+* * Options PMR
+* * Présence de chaises pour bébés
+* Interface graphique conviviale
+* Gestion des tables :
+* * 26 tables de 4 personnes
+* * 1 table de 15 personnes
+* * Espace "VIP" avec 4 tables de 4 personnes
+* Choix du type de nourriture : Europe, Asie, Afrique, Amérique du Nord ou du Sud
+* Précision des besoins d'accessibilité PMR et chaises pour bébés
+* Réalisation en Python
+* Compatibilité avec le système d'exploitation Windows
+##Exigences non fonctionnelles
+* Protection des données : Aucune donnée ne doit sortir du restaurant via un réseau.
+* Compatibilité : L'application doit fonctionner sur le système d'exploitation Windows.
+* Convivialité : L'application doit être conviviale pour des utilisateurs non experts en informatique.
+## Profils Utilisateurs
+Les employés du restaurant sont les utilisateurs principaux de l'application. Ils doivent pouvoir l'utiliser facilement sans avoir une expertise informatique.
+## Contraintes
+* Langage de programmation : Python
+* Utilisation exclusivement interne au restaurant
