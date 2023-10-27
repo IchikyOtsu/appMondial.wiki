@@ -1,0 +1,33 @@
+# Cahier des charges
+## Client
+* Nom du client : Monsieur Dim Sum
+* Restaurant : "Au Bistro MAES Mondial" à Braine-l'Alleud
+* Secteur d'activité : HORECA
+## Objectif du Projet / Besoin
+Le projet vise à développer un outil de gestion convivial pour les réservations de tables de restaurant. Cet outil devra également faciliter la gestion des approvisionnements en ingrédients.
+## Contexte
+Monsieur Dim Sum est le propriétaire du restaurant "Au Bistro MAES Mondial", qui propose une variété de cuisines internationales. Le restaurant offre différents types de services, y compris un service VIP, ce qui nécessite une organisation précise. L'application doit aider à optimiser le nombre de clients par table et la gestion des ingrédients.
+## Prestataire 
+Une équipe de 3 membres, y compris le client, sera responsable de la réalisation du projet.
+## Public cible 
+Les utilisateurs finaux de l'outil seront Monsieur Dim Sum et ses employés.
+## Fonctionnalités : 
+L'application devra inclure les fonctionnalités suivantes :
+
+> Enregistrement des réservations avec les informations suivantes :
+> Nom du client
+> Numéro du client
+> Type de service demandé
+> Heure et date de la réservation
+> Nombre de personnes attendues
+> Options PMR
+> Présence de chaises pour bébés
+Interface graphique conviviale
+Gestion des tables :
+26 tables de 4 personnes
+1 table de 15 personnes
+Espace "VIP" avec 4 tables de 4 personnes
+Choix du type de nourriture : Europe, Asie, Afrique, Amérique du Nord ou du Sud
+Précision des besoins d'accessibilité PMR et chaises pour bébés
+Réalisation en Python
+Compatibilité avec le système d'exploitation Windows
