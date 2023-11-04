@@ -30,7 +30,7 @@ L'application devra inclure les fonctionnalités suivantes :
 * La possibilité de modifier le nombres de tables disponibles et leurs dispositions en cas de changement dans l'établissement.
 * Choix du type de nourriture : Europe, Asie, Afrique, Amérique du Nord ou du Sud. L'application sera capable de donner pour une journée en particulier le nombres de repas par types afin de permettre à la cuisine de savoir combien de portions préparer. (étant donné que les plats sont unique chaque jour.)
 * Précision des besoins d'accessibilité PMR et chaises pour bébés, l'application signalera alors au personnel d'installer une chaise pour bébé et placera les client à une table accessible pour les PMR.
-##Exigences non fonctionnelles
+## Exigences non fonctionnelles
 * Protection des données : Aucune donnée ne doit sortir du restaurant via un réseau.
 * Convivialité : L'application doit être conviviale pour des utilisateurs non experts en informatique.
 ## Profils Utilisateurs
