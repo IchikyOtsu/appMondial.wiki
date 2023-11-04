@@ -32,7 +32,7 @@ L'application devra inclure les fonctionnalités suivantes :
 * Précision des besoins d'accessibilité PMR et chaises pour bébés, l'application signalera alors au personnel d'installer une chaise pour bébé et placera les client à une table accessible pour les PMR.
 ## Exigences non fonctionnelles
 * Protection des données : Aucune donnée ne doit sortir du restaurant via un réseau.
-* Convivialité : L'application doit être conviviale pour des utilisateurs non experts en informatique.
+* Convivialité : L'application doit être conviviale pour des utilisateurs non experts en informatique. (User Friendly)
 ## Profils Utilisateurs
 Les employés du restaurant sont les utilisateurs principaux de l'application. Ils doivent pouvoir l'utiliser facilement sans avoir une expertise informatique.
 ## Contraintes
