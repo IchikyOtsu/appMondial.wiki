@@ -27,17 +27,16 @@ L'application devra inclure les fonctionnalités suivantes :
    * 26 tables de 4 personnes
    * 1 table de 15 personnes
    * Espace "VIP" avec 4 tables de 4 personnes
-* Choix du type de nourriture : Europe, Asie, Afrique, Amérique du Nord ou du Sud
-* Précision des besoins d'accessibilité PMR et chaises pour bébés
-* Réalisation en Python
-* Compatibilité avec le système d'exploitation Windows
+* La possibilité de modifier le nombres de tables disponibles et leurs dispositions en cas de changement dans l'établissement.
+* Choix du type de nourriture : Europe, Asie, Afrique, Amérique du Nord ou du Sud. L'application sera capable de donner pour une journée en particulier le nombres de repas par types afin de permettre à la cuisine de savoir combien de portions préparer. (étant donné que les plats sont unique chaque jour.)
+* Précision des besoins d'accessibilité PMR et chaises pour bébés.
 ##Exigences non fonctionnelles
 * Protection des données : Aucune donnée ne doit sortir du restaurant via un réseau.
-* Compatibilité : L'application doit fonctionner sur le système d'exploitation Windows.
 * Convivialité : L'application doit être conviviale pour des utilisateurs non experts en informatique.
 ## Profils Utilisateurs
 Les employés du restaurant sont les utilisateurs principaux de l'application. Ils doivent pouvoir l'utiliser facilement sans avoir une expertise informatique.
 ## Contraintes
+* Compatible avec Windows
 * Langage de programmation : Python
 * Utilisation exclusivement interne au restaurant
 ## MVP
