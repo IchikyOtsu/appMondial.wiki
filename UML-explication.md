@@ -1,19 +1,11 @@
-* Reservation - Table :
-1. Relation : Association (une réservation est associée à une table).
-2. Cardinalité : 1:N (une table peut être associée à plusieurs réservations à différents moments).
+1. Restaurant : Cette classe est au cœur de votre système. Chaque instance de Restaurant peut contenir plusieurs Etage, illustrant la structure physique du restaurant. Les méthodes incluent la gestion des étages (ajout, suppression, etc.).
 
-* ReservationManager - Reservation :
-1. Relation : Agrégation (le gestionnaire de réservation contient des réservations).
-2. Cardinalité : 1:N (un gestionnaire peut gérer plusieurs réservations).
+2. Etage : Représente un étage dans le restaurant, chaque étage étant lié à un TypeService unique. Cette association indique le type de service (par exemple, standard ou VIP) fourni sur cet étage.
 
-* TableManager - Table : 
-1. Relation : Agrégation (le gestionnaire de tables contient des tables).
-2. Cardinalité : 1:N (un gestionnaire peut gérer plusieurs tables).
+3. TypeService et TypeCuisine : Ces classes fournissent des informations sur les services offerts et les types de cuisine disponibles. Ils sont associés respectivement avec Etage et Reservation, indiquant le type de service pour chaque étage et le type de cuisine pour chaque réservation.
 
-* Reservation - TypeCuisine :
-1. Relation : Association (une réservation peut inclure un type de cuisine préféré).
-2.  Cardinalité : 1:1 (chaque réservation est pour un type de cuisine spécifique).
+4. Table : Liée à TypeService, chaque table appartient à un type de service spécifique.
 
-* Table - TypeService :
-1. Relation : Association (une table est associée à un type de service, comme VIP ou standard).
-2. Cardinalité : 1:1 (chaque table a un type de service spécifique).
+5. Reservation : Chaque réservation est associée à une Table et un TypeCuisine, indiquant où et avec quel type de cuisine la réservation est faite.
+
+6. ReservationManager, TableManager, TypeServicesManager, typeCuisineManager : Ces classes d'agrégation gèrent les ensembles de Reservation et de Table, fournissant des fonctionnalités pour leur manipulation globale.
