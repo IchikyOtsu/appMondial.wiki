@@ -11,4 +11,5 @@
 6. ReservationManager, TableManager, TypeServicesManager, typeCuisineManager : Ces classes d'agrégation gèrent les ensembles de Reservation et de Table, fournissant des fonctionnalités pour leur manipulation globale.
 
 7. Il y aura une classe à part qui gèrera l'initialisation des Managers et qui s'occupera de gérer la sauvegarde de l'ensemble des données.
-![](https://drive.google.com/file/d/1miwX36DkhCC9wnnnsgAV8l7P2ACIrtwy/view?usp=sharing)
+
+![d](file:///C:/Users/legra/Downloads/DiagrammeUML.drawio_2.pdf)
