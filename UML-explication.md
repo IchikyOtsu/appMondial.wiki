@@ -1,6 +1,6 @@
-1. Restaurant : Cette classe est au cœur de votre système. Chaque instance de Restaurant peut contenir plusieurs Etage, illustrant la structure physique du restaurant. Les méthodes incluent la gestion des étages (ajout, suppression, etc.).
+1. Restaurant : Cette classe est au cœur de notre système. Chaque instance de Restaurant peut contenir plusieurs Etage, illustrant la structure physique du restaurant. Les méthodes incluent la gestion des étages (ajout, suppression, etc.).
 
-2. Etage : Représente un étage dans le restaurant, chaque étage étant lié à un TypeService unique. Cette association indique le type de service (par exemple, standard ou VIP) fourni sur cet étage.
+2. Etage : Représente un étage dans le restaurant, chaque étage étant lié à un TypeService unique. Cette association indique le type de service (par exemple, standard ou VIP) fourni sur cet étage. Dans le contexte du client il s'agit du Rooftop et de l'étage principal mais il sera possible d'ajouter ou de supprimer les étages.
 
 3. TypeService et TypeCuisine : Ces classes fournissent des informations sur les services offerts et les types de cuisine disponibles. Ils sont associés respectivement avec Etage et Reservation, indiquant le type de service pour chaque étage et le type de cuisine pour chaque réservation.
 
@@ -9,3 +9,5 @@
 5. Reservation : Chaque réservation est associée à une Table et un TypeCuisine, indiquant où et avec quel type de cuisine la réservation est faite.
 
 6. ReservationManager, TableManager, TypeServicesManager, typeCuisineManager : Ces classes d'agrégation gèrent les ensembles de Reservation et de Table, fournissant des fonctionnalités pour leur manipulation globale.
+
+7. Il y aura une classe à part qui gèrera l'initialisation des Managers et qui s'occupera de gérer la sauvegarde de l'ensemble des données.
