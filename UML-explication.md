@@ -12,4 +12,4 @@
 
 7. Il y aura une classe à part qui gèrera l'initialisation des Managers et qui s'occupera de gérer la sauvegarde de l'ensemble des données.
 
-![d](DiagrammeUML.drawio_2.pdf)
+![d](https://github.com/IchikyOtsu/appMondial/blob/e8938703ff33c9ce426c20c22e5ad422e390d178/uml.drawio.png)
