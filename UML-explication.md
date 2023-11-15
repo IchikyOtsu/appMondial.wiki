@@ -12,4 +12,4 @@
 
 7. Il y aura une classe à part qui gèrera l'initialisation des Managers et qui s'occupera de gérer la sauvegarde de l'ensemble des données.
 
-![d](file:///C:/Users/legra/Downloads/DiagrammeUML.drawio_2.pdf)
+![d](DiagrammeUML.drawio_2.pdf)
