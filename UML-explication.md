@@ -14,4 +14,13 @@
 
 ![d](https://github.com/IchikyOtsu/appMondial/blob/b2c7b2c3250550afb9162a6d00ef76c6428039b7/DiagrammeUML.drawio.png)
 
-![](https://github.com/IchikyOtsu/appMondial/blob/e8938703ff33c9ce426c20c22e5ad422e390d178/architecture.drawio.png)
+Diagramme d'architecture : 
+1. Interface Utilisateur (GUI) :
+Permet aux utilisateurs d'interagir avec le système, de créer et gérer des réservations.
+
+2. Gestion des Réservations :
+Traite les demandes de l'interface utilisateur, gère la logique métier.
+
+3. Système de Stockage (Data) : Stocke et récupère les données de réservation et d'autres informations.
+
+![](https://github.com/IchikyOtsu/appMondial/blob/382f22244ef6ef40934fff9bb77d4a5824d0526e/architecture.drawio%20(1).png)
