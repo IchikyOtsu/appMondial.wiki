@@ -12,7 +12,15 @@ Nous consignons minutieusement chaque point important abordé lors des réunions
 
 ## **Forces et Faiblesses**
 
-Au début du projet, nous avons constaté que notre approche manquait de coordination, chaque membre travaillant indépendamment sans véritable harmonie. Pour remédier à cela, nous avons décidé de repartir sur de nouvelles bases, en adoptant une approche fonctionnelle. Chaque fonction est désormais assignée à une personne, avec des directives claires basées sur nos diagrammes UML et de structure.
+### **Identification et Correction des Faiblesses Initiales**  
+En début de projet, nous avons identifié un manque significatif de coordination, avec chaque membre de l'équipe travaillant de manière isolée, ce qui créait un manque d'harmonie dans notre approche globale. Pour résoudre ce problème, nous avons pris la décision stratégique de recommencer avec une approche plus fonctionnelle. Nous avons attribué des tâches spécifiques à chaque membre de l'équipe, guidés par des directives précises élaborées à partir de nos diagrammes UML et de structure. Cette réorganisation a permis d'instaurer une meilleure cohésion au sein de l'équipe.
+
+### **Exploitation des Forces Actuelles**  
+Actuellement, notre méthode de travail repose sur la décomposition des tâches et leur répartition équitable parmi les membres de l'équipe. Cette stratégie s'est avérée être une force majeure, nous permettant de progresser rapidement et efficacement. Grâce à cette approche, nous sommes confiants dans notre capacité à respecter les délais fixés. La poursuite de cette méthode nous semble essentielle pour maintenir notre rythme et assurer le succès du projet dans les temps impartis.
+
+### **Adaptation Réussie à un Changement d'Équipe**
+Récemment, notre équipe a eu l'opportunité d'accueillir un nouveau membre. Grâce à notre approche flexible et structurée du travail en groupe, nous avons pu intégrer facilement ce nouveau collaborateur dans nos processus. Cette transition s'est faite sans heurts, démontrant la robustesse et l'adaptabilité de notre méthode de travail.
+
 
 ## **Planification**
 
