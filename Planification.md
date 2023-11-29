@@ -32,4 +32,4 @@ Récemment, notre équipe a eu l'opportunité d'accueillir un nouveau membre. Gr
 - **Semaine du 18 Décembre** : Préparation de la version finale et présentation finale au client.
 
 ## Exemple d'une prise de note : 
-![ex](https://github.com/IchikyOtsu/appMondial/blob/7e8117ec28b14a2a03d4e872d150adcf92e9b734/Projet.pdf)
+![ex](https://github.com/IchikyOtsu/appMondial/blob/0ef9527e715416a85fb3c6abeff8581625589f3d/Capture%20d'%C3%A9cran%202023-11-29%20151743.png)
