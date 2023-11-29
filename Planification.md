@@ -21,7 +21,6 @@ Actuellement, notre méthode de travail repose sur la décomposition des tâches
 ### **Adaptation Réussie à un Changement d'Équipe**
 Récemment, notre équipe a eu l'opportunité d'accueillir un nouveau membre. Grâce à notre approche flexible et structurée du travail en groupe, nous avons pu intégrer facilement ce nouveau collaborateur dans nos processus. Cette transition s'est faite sans heurts, démontrant la robustesse et l'adaptabilité de notre méthode de travail.
 
-
 ## **Planification**
 
 - **Semaine du 27 Novembre** : L'objectif est de finaliser le planning pour la suite du projet et d'apporter des améliorations à certains aspects, notamment la base de données.
@@ -31,3 +30,6 @@ Récemment, notre équipe a eu l'opportunité d'accueillir un nouveau membre. Gr
 - **Semaine du 11 Décembre** : Validation de l'évaluation sur les tests unitaires.
 
 - **Semaine du 18 Décembre** : Préparation de la version finale et présentation finale au client.
+
+## Exemple d'une prise de note : 
+![](https://github.com/IchikyOtsu/appMondial/blob/7e8117ec28b14a2a03d4e872d150adcf92e9b734/Projet.pdf)
