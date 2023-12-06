@@ -58,6 +58,9 @@ Cette méthode renvoie le type de cuisine rechercher si son id est dans la liste
 
 
 
+ 
+
+
 
 
 
