@@ -3,19 +3,19 @@ Cette page documente les méthodes et fonctionnalités de la classe **Reservatio
 
 
 ### Ajout de Réservation
-**Signature **: addReservation(self, addRes)
-**Description **: Ajoute une nouvelle réservation à la liste.
-**Pre **: addRes doit être une instance de Reservation.
-**Post **: La nouvelle réservation est ajoutée à la liste.
+**Signature ** : addReservation(self, addRes)
+**Description ** : Ajoute une nouvelle réservation à la liste.
+**Pre ** : addRes doit être une instance de Reservation.
+**Post ** : La nouvelle réservation est ajoutée à la liste.
  La vérification isinstance(addRes, Reservation) assure que seul un objet de type Reservation peut être ajouté à la liste. Cela empêche l'ajout de données inappropriées ou corrompues, préservant ainsi l'intégrité des données de la liste des réservations.
 
 ***
 
 ### Suppression de Réservation
-**Signature **: removeReservation(self, rmvRes)
-**Description **: Supprime une réservation de la liste.
-**Pre **: rmvRes doit être une instance de Reservation et doit exister dans la liste.
-Post : La réservation spécifiée est retirée de la liste.
+**Signature ** : removeReservation(self, rmvRes)
+**Description ** : Supprime une réservation de la liste.
+**Pre ** : rmvRes doit être une instance de Reservation et doit exister dans la liste.
+**Post ** : La réservation spécifiée est retirée de la liste.
  La validation isinstance(rmvRes, Reservation) and rmvRes in self.reservations garantit que l'objet à supprimer est bien une instance de Reservation et qu'il est présent dans la liste. Cette double vérification protège contre les tentatives de suppression d'objets inexistants ou de types incorrects, évitant ainsi les erreurs d'exécution.
 
 ***
