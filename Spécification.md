@@ -1,5 +1,6 @@
 ## ReservationManager Class
 Cette page documente les méthodes et fonctionnalités de la classe **ReservationManager**, qui gère les réservations dans notre système.
+
 Auteur : Delcroix Brice
 
 ### Ajout de Réservation
