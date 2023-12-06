@@ -4,9 +4,13 @@ Cette page documente les méthodes et fonctionnalités de la classe **Reservatio
 
 ### Ajout de Réservation
 **Signature** : addReservation(self, addRes)
+
 **Description** : Ajoute une nouvelle réservation à la liste.
+
 **Pre** : addRes doit être une instance de Reservation.
+
 **Post** : La nouvelle réservation est ajoutée à la liste.
+
  La vérification isinstance(addRes, Reservation) assure que seul un objet de type Reservation peut être ajouté à la liste. Cela empêche l'ajout de données inappropriées ou corrompues, préservant ainsi l'intégrité des données de la liste des réservations.
 
 ***
