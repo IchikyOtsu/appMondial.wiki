@@ -24,7 +24,8 @@ Auteur : Weili Zheng
 
 **Description** : Supprime une table de la liste des tables
 
-**PRE** : table doit être une table existante dans la liste.
+**PRE** : table doit être une table existante dans la liste. 
+ 
 **POST** : Supprime la table spécifiée de la liste des tables.
 
 
@@ -36,7 +37,8 @@ Auteur : Weili Zheng
 
 **Description** : Recherche une table avec un numéro spécifique
 
-**PRE** : num doit être un entier correspondant au numéro de table à rechercher.
+**PRE** : num doit être un entier correspondant au numéro de table à rechercher. 
+ 
 **POST** : Renvoie la table correspondant au numéro spécifié s'il en existe une.
 
 Cette méthode recherche une table sur base d'un numéro, elle vérifie si le numéro de table se trouve dans la liste et le retourne si elle existe.
@@ -49,12 +51,16 @@ Cette méthode recherche une table sur base d'un numéro, elle vérifie si le nu
 
 **Description** : Affiche les informations sur les tables
 
-**PRE** : -
+**PRE** : - 
+ 
 **POST** : Affiche les informations de chaque table dans la liste
 
 Cette méthode affiche un à un les tables contenues dans la liste.
 
 
 ***
+
+[Voici le lien qui mène au code de tableManager](https://github.com/IchikyOtsu/appMondial/blob/Wei/utils/classes/tableManager.py)
+
 
 
