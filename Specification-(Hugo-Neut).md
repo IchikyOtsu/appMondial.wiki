@@ -7,15 +7,15 @@ Signature: __init__(self, nom : str , telNum, numTable, dateHeure, idCuisine, pm
 Description: initialisation d'une Reservation
 
 PRE:
-*-nom : doit être un str
-*-telNum : doit être un str
-*-numTable : doit être un chiffre strictement plus grand que 0
-*-dateHeure : doit être une date sous forme "annee-mois-hour heure:minute"
-*-idCuisine : doit être une chaine de caractère qui est égal a eu , azy , af , an ou as 
-*-pmr : doit être un chiffre plus grand ou égal a 0
-*-bb : doit être un chiffre plus grand ou égal a 0
-*-nbrClient : doit être un chiffre strictement plus grand que 1 
-*-idRes : doit être un chiffre strictement plus grand que 0
+* -nom : doit être un str
+* -telNum : doit être un str
+* -numTable : doit être un chiffre strictement plus grand que 0
+* -dateHeure : doit être une date sous forme "annee-mois-hour heure:minute"
+* -idCuisine : doit être une chaine de caractère qui est égal a eu , azy , af , an ou as 
+* -pmr : doit être un chiffre plus grand ou égal a 0
+* -bb : doit être un chiffre plus grand ou égal a 0
+* -nbrClient : doit être un chiffre strictement plus grand que 1 
+* -idRes : doit être un chiffre strictement plus grand que 0
 POST:
     -Initialisation de la table Reservation
 
