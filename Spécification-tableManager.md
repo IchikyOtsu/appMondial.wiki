@@ -60,7 +60,7 @@ Cette méthode affiche un à un les tables contenues dans la liste.
 
 ***
 
-[Voici le lien qui mène au code de tableManager](https://github.com/IchikyOtsu/appMondial/blob/Wei/utils/classes/tableManager.py)
+[Voici le lien qui mène au code de tableManager](https://github.com/IchikyOtsu/appMondial/blob/weiSave/tableManager.py)
 
 
 
