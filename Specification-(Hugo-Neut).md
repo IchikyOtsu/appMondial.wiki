@@ -15,7 +15,7 @@ PRE:
     -pmr : doit être un chiffre plus grand ou égal a 0
     -bb : doit être un chiffre plus grand ou égal a 0
     -nbrClient : doit être un chiffre strictement plus grand que 1 
-    -idRes : doit être un chiffre strictement plus grand que
+    -idRes : doit être un chiffre strictement plus grand que 0
 POST:
     -Initialisation de la table Reservation
 
@@ -104,5 +104,5 @@ Description : Modification du nombre de bb
 PRE: new_bb doit être un chiffre plus grand ou égale a 0
 POST: Initialisation d'un nouveau bb a l'instance
 
-
+`[Class Reservation ](https://github.com/IchikyOtsu/appMondial/blob/Wei/utils/classes/reservation.py)`
 
