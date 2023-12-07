@@ -4,7 +4,7 @@ Cette page documente les méthodes et fonctionnalités de la classe **Reservatio
 Auteur : Delcroix Brice
 
 ### Ajout de Réservation
-**Signature** : `add_reservation(self, new_reservation)`
+**Signature** : `addReservation(self, new_reservation)`
 
 **Description** : Ajoute une nouvelle réservation à la liste.
 
@@ -17,7 +17,7 @@ La vérification `isinstance(new_reservation, Reservation)` assure que seul un o
 ***
 
 ### Suppression de Réservation
-**Signature** : `remove_reservation(self, reservation_to_remove)`
+**Signature** : `removeReservation(self, reservation_to_remove)`
 
 **Description** : Supprime une réservation de la liste.
 
@@ -30,7 +30,7 @@ La validation `isinstance(reservation_to_remove, Reservation)` et `reservation_t
 ***
 
 ### Recherche de Réservation par Nom
-**Signature** : `find_reservation_by_name(self, name)`
+**Signature** : `findReservationByName(self, name)`
 
 **Description** : Trouve une réservation par son nom.
 
@@ -43,7 +43,7 @@ La vérification `isinstance(name, str)` s'assure que le paramètre fourni est u
 ***
 
 ### Recherche de Réservation par Table
-**Signature** : `find_reservation_by_table(self, table)`
+**Signature** : `findReservationByTable(self, table)`
 
 **Description** : Trouve des réservations par numéro de table.
 
@@ -56,7 +56,7 @@ La vérification `isinstance(table, int)` confirme que le numéro de table est b
 ***
 
 ### Affichage des Réservations
-**Signature** : `display_reservations(self)`
+**Signature** : `affichage(self)`
 
 **Description** : Affiche toutes les réservations.
 
