@@ -58,6 +58,8 @@ Si la liste existe, cette méthode va afficher les éléments de cette liste un 
 Cette méthode renvoie le type de cuisine rechercher si son id est dans la liste.
 ***
 
+[Voici le lien qui mène au code](https://github.com/IchikyOtsu/appMondial/blob/Wei/utils/classes/type_cuisine_manager.py)
+
 
 
 
