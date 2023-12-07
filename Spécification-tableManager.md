@@ -8,10 +8,12 @@ Auteur : Weili Zheng
 
 **Signature** : addTable(self, new_table)
 
-**Description** : Ajoute une nouvelle table à la liste des tables
+**Description** : Ajoute une nouvelle table à la liste des tables 
 
-**PRE** : new_table doit être un objet de type Table.
-**POST** : Ajoute la nouvelle table à la liste des tables
+**PRE** : new_table doit être un objet de type Table. 
+
+**POST** : Ajoute la nouvelle table à la liste des tables 
+
 
 
 ***
