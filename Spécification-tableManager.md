@@ -10,7 +10,7 @@ Auteur : Weili Zheng
 
 **Description** : Ajoute une nouvelle table à la liste des tables.
 
-**PRE** : new_table doit être un objet issu de la classe Table sinon une TypeError sera Raise 
+**PRE** : new_table doit être un objet issu de la classe Table sinon une TypeError sera Raise  
 **POST** : Ajoute la nouvelle table à la liste des tables.
 
 
