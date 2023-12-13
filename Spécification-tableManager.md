@@ -47,7 +47,7 @@ Cette méthode recherche une table sur base d'un numéro, elle vérifie si le nu
 
 **Description** :Affiche les informations sur les tables. 
 
-**PRE** : - 
+**PRE** : -  
 **POST** :Affiche les informations de chaque table dans la liste. Les informations comprennent : numéro de table, capacité, état, etc.
         
 
