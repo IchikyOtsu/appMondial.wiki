@@ -6,21 +6,17 @@ Auteur : Hugo Neut
 Signature: __init__(self, nom : str , telNum, numTable, dateHeure, idCuisine, pmr=0, bb=0, nbrClient =1,idRes = 1)
 Description: initialisation d'une Reservation
 
-PRE:
-* -nom : doit être un str
-* -telNum : doit être un str
-* -numTable : doit être un chiffre strictement plus grand que 0
-* -dateHeure : doit être une date sous forme "annee-mois-hour heure:minute"
-* -idCuisine : doit être une chaine de caractère qui est égal a eu , azy , af , an ou as 
-* -pmr : doit être un chiffre plus grand ou égal a 0
-* -bb : doit être un chiffre plus grand ou égal a 0
-* -nbrClient : doit être un chiffre strictement plus grand que 1 
-* -idRes : doit être un chiffre strictement plus grand que 0
+PRE :
+* le nom doit être une chaine de caractère
+* le numéro de téléphone (telNum) doit être une chaine de caractère
+* le numéro de Table doit être un chiffre strictement plus grand que 0
+* l'identification du type cuisine doit être égale a eu , azy , af , an , VIP ou as
+* pmr doit être un chiffre plus grand ou égale a 0
+* bb doit être un chiffre plus grand ou égale a 0
+* le nombre de Client doit être un chiffre plus grand ou égal a 1
+* l'identification de la Reservation doit être un strictement plus grand que 0
 
-POST:
-    -Initialisation de la table Reservation
-
-grace a l'utilisation des assert on aura d'office une données valide pour toutes la reservation cependant si c'est une mauvaise données , le programme s'arrête . on aurait pu utiliser try except cependant si l'initialisation de la classe prncipal est fausse , le programme pourrait ne pas aimer certaine données et donc une mauvaise reservation.
+POST : création d'une nouvelle instance Reservation
 
 ## __str__
 
@@ -29,16 +25,18 @@ Description: Affichage de la classe
 
 PRE : --
 
-POST :affiche un Object de toutes les donnes de l'instance
+POST :retourne une representation textuel de la reservation
 
 ## nom.setter
 
 Signature : nom(self,new_nom)
 Description : Modification de nom
 
-PRE: new_nom doit être un str
+PRE: --
 
-POST: Initialisation d'un nouveau nom a l'instance
+POST: 
+* modification du nom de l'instance
+* raise TypeError si le new_nom n'est pas une chaine de caractère
       
 
 ## idRes.setter
@@ -46,18 +44,25 @@ POST: Initialisation d'un nouveau nom a l'instance
 Signature : idRes(self,new_idRes)
 Description : Modification de id de Reservation 
 
-PRE: new_idRes doit être un chiffres strictement plus grand que 0
+PRE: --
 
-POST: Initialisation d'un nouveau idRes a l'instance
+POST:
+* modification de l'id de Reservation de l'instance
+* raise TypeError si new_id_res n'est pas un chiffre
+* raise ValueError si new_id_res n'est pas un chiffre strictement plus grand que 0
 
 ## telNum.setter
 
 Signature : telNum(self,new_telNum)
-Description : Modification du numéro de téléphone 
+Description : 
+* modification du numéro de téléphone de l'instance
+* raise TypeError si le numero de téléphone n'est pas une chaine de caractère 
 
-PRE: new_telNum doit être un str avec un + de dans ( exemple +32473672637)
+PRE: --
 
-POST: Initialisation d'un nouveau telNum a l'instance
+POST: 
+* modification du numéro de téléphone de l'instance
+* raise TypeError si le numero de téléphone n'est pas une chaine de caractère
 
 
 ## numTable.setter
@@ -65,36 +70,36 @@ POST: Initialisation d'un nouveau telNum a l'instance
 Signature : numTable(self,new_numTable)
 Description : Modification du numéro de table 
 
-PRE: new_numTables doit être un chiffres strictement plus grand que 0
+PRE: --
 
-POST: Initialisation d'un nouveau numTable a l'instance
+POST: 
+* modification du numéro de table de l'instance
+* raise TypeError si le numéro de table n'est pas un chiffre
+* raise ValueError si le numéro de table n'est pas un chiffre strictement plus grand que 0
 
 ## nbrClient.setter
 
 Signature : nbrClient(self,new_nbrClient)
 Description : Modification du nombre de client 
 
-PRE: new_nbrClient doit être un chiffres strictement plus grand que 1
+PRE: --
 
-POST: Initialisation d'un nouveau nbrClient a l'instance
-
-## dateHeure.setter
-
-Signature : dateHeure(self,new_dateHeure)
-Description : Modification de la date et l'heure
-
-PRE: new_dateHeure doit respecter le format "années-mois-jour heure:minute"
-
-POST: Initialisation d'un nouveau dateHeure a l'instance
+POST: 
+* modification du nombre de client de l'instance
+* raise TypeError si le nombre de client n'est pas un chiffre
+* raise ValueError si le nombre de client n'est pas un chiffre plus grand ou égal a 1
 
 ## idCuisine.setter
 
 Signature : idCuisine(self,new_idCuisine)
 Description : Modification de id de Cuisine 
 
-PRE: new_idCuisine doit être une chaine de caractère qui est égal a eu , azy , af , an ou as
+PRE: --
 
-POST: Initialisation d'un nouveau idCuisine a l'instance
+POST:
+* modification de l'identification du type de cuisine de l'instance
+* raise TypeError si l' identification du type de cusine n'est pas une chaine de caractère
+* raise ValueError si l'id du type de cuisine n'est pas égal a eu, azy, af, VIP, an ou as
 
 
 ## pmr.setter
@@ -102,18 +107,23 @@ POST: Initialisation d'un nouveau idCuisine a l'instance
 Signature : pmr(self,new_pmr)
 Description : Modification du nombre de pmr 
 
-PRE: new_pmr doit être un chiffre plus grand ou égale a 0
+PRE: --
 
-POST: Initialisation d'un nouveau pmr a l'instance
+POST: 
+* modification du nombre de pmr de l'instance
+* raise TypeError si le nombre de pmr n'est pas un chiffre
+* raise ValueError si le nombre de pmr n'est pas un chiffre plus grand ou égal à 0
 
 ## bb.setter
 
 Signature : bb(self,new_bb)
 Description : Modification du nombre de bb
 
-PRE: new_bb doit être un chiffre plus grand ou égale a 0
+PRE: --
 
-POST: Initialisation d'un nouveau bb a l'instance
+POST:  
+* modification du nombre de bb de l'instance
+* raise TypeError si le nombre de bb n'est pas un chiffre
+* raise ValueError si le nombre de bb n'est pas un chiffre plus grand ou égal à 0
 
-`[Class Reservation ](https://github.com/IchikyOtsu/appMondial/blob/Wei/utils/classes/reservation.py)`
 
