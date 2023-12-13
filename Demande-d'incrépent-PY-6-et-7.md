@@ -20,6 +20,8 @@ Les deux commits ont servi à l'implémentation de la DB JSON pour remplacer PKL
 
 [Insertion des données dans le tableau HTML/JS](https://github.com/IchikyOtsu/appMondial/commit/83dd84c895f5e6dbeb71147e40068f0e5b577d5a)
 
+[Ajout de la fonction suppression dans le GUI](https://github.com/IchikyOtsu/appMondial/commit/7bbe80c42273a31f128d19565a6a2f369c026621)
+
 ## Hugo
 [Création de tableManager](https://github.com/IchikyOtsu/appMondial/commit/0c675b6a25fe0d195a28ac56086236d8b04f33e7)
 
