@@ -1,6 +1,7 @@
 ### Class Reservation
 
-cette page wiki explique les différentes  methode de la class Reservation , cette class est la principal dans le Projet 
+cette page wiki explique les différentes  méthode de la class Reservation , cette class est la principal du Projet 
+
 Auteur : Hugo Neut 
 ## 1. __init__
 Signature: __init__(self, nom : str , telNum, numTable, dateHeure, idCuisine, pmr=0, bb=0, nbrClient =1,idRes = 1)
