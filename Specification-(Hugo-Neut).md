@@ -4,6 +4,7 @@ cette page wiki explique les différentes  methode de la class Reservation , cet
 Auteur : Hugo Neut 
 ## 1. __init__
 Signature: __init__(self, nom : str , telNum, numTable, dateHeure, idCuisine, pmr=0, bb=0, nbrClient =1,idRes = 1)
+
 Description: initialisation d'une Reservation
 
 PRE :
@@ -21,6 +22,7 @@ POST : création d'une nouvelle instance Reservation
 ## __str__
 
 Signature: __str__(self)
+
 Description: Affichage de la classe
 
 PRE : --
@@ -30,6 +32,7 @@ POST :retourne une representation textuel de la reservation
 ## nom.setter
 
 Signature : nom(self,new_nom)
+
 Description : Modification de nom
 
 PRE: --
@@ -42,6 +45,7 @@ POST:
 ## idRes.setter
 
 Signature : idRes(self,new_idRes)
+
 Description : Modification de id de Reservation 
 
 PRE: --
@@ -54,6 +58,7 @@ POST:
 ## telNum.setter
 
 Signature : telNum(self,new_telNum)
+
 Description : 
 * modification du numéro de téléphone de l'instance
 * raise TypeError si le numero de téléphone n'est pas une chaine de caractère 
@@ -68,6 +73,7 @@ POST:
 ## numTable.setter
 
 Signature : numTable(self,new_numTable)
+
 Description : Modification du numéro de table 
 
 PRE: --
@@ -80,6 +86,7 @@ POST:
 ## nbrClient.setter
 
 Signature : nbrClient(self,new_nbrClient)
+
 Description : Modification du nombre de client 
 
 PRE: --
@@ -92,6 +99,7 @@ POST:
 ## idCuisine.setter
 
 Signature : idCuisine(self,new_idCuisine)
+
 Description : Modification de id de Cuisine 
 
 PRE: --
@@ -105,6 +113,7 @@ POST:
 ## pmr.setter
 
 Signature : pmr(self,new_pmr)
+
 Description : Modification du nombre de pmr 
 
 PRE: --
@@ -117,6 +126,7 @@ POST:
 ## bb.setter
 
 Signature : bb(self,new_bb)
+
 Description : Modification du nombre de bb
 
 PRE: --
