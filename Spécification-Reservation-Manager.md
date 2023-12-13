@@ -41,7 +41,7 @@ La validation `isinstance(reservation_to_remove, Reservation)` et `reservation_t
 
 **Pre** : `name` de la réservation
 
-**Post** : Retourne la réservation correspondant au nom donné.
+**Post** : Retourne la réservation correspondant au nom donné. Sinon renvoie None.
 
 **Raise** : name doit être une chaîne de caractères.
 
