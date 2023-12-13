@@ -8,9 +8,11 @@ Auteur : Delcroix Brice
 
 **Description** : Ajoute une nouvelle réservation à la liste.
 
-**Pre** : `new_reservation` doit être une instance de `Reservation`.
+**Pre** : `new_reservation` a ajouter
 
 **Post** : La nouvelle réservation est ajoutée à la liste.
+
+**raise** : new_reservation doit être une instance de Reservation.
 
 La vérification `isinstance(new_reservation, Reservation)` assure que seul un objet de type `Reservation` peut être ajouté à la liste. Cela empêche l'ajout de données inappropriées ou corrompues, préservant ainsi l'intégrité des données de la liste des réservations.
 
@@ -25,6 +27,9 @@ La vérification `isinstance(new_reservation, Reservation)` assure que seul un o
 
 **Post** : La réservation spécifiée est retirée de la liste.
 
+**Raise** : reservation_to_remove doit être une instance de Reservation 
+                et faire partie de self.reservations.
+
 La validation `isinstance(reservation_to_remove, Reservation)` et `reservation_to_remove in self.reservations` garantit que l'objet à supprimer est bien une instance de `Reservation` et qu'il est présent dans la liste. Cette double vérification protège contre les tentatives de suppression d'objets inexistants ou de types incorrects, évitant ainsi les erreurs d'exécution.
 
 ***
@@ -34,9 +39,11 @@ La validation `isinstance(reservation_to_remove, Reservation)` et `reservation_t
 
 **Description** : Trouve une réservation par son nom.
 
-**Pre** : `name` doit être une chaîne de caractères.
+**Pre** : `name` de la réservation
 
 **Post** : Retourne la réservation correspondant au nom donné.
+
+**Raise** : name doit être une chaîne de caractères.
 
 La vérification `isinstance(name, str)` s'assure que le paramètre fourni est une chaîne de caractères, ce qui est essentiel pour une recherche par nom. Cela évite les erreurs de type et assure que la méthode fonctionne comme prévu.
 
@@ -47,9 +54,11 @@ La vérification `isinstance(name, str)` s'assure que le paramètre fourni est u
 
 **Description** : Trouve des réservations par numéro de table.
 
-**Pre** : `table` doit être un entier.
+**Pre** : Numéro de `table`
 
 **Post** : Retourne une liste de réservations pour la table spécifiée.
+
+**Raise** : table doit être un entier.
 
 La vérification `isinstance(table, int)` confirme que le numéro de table est bien un entier. Cela est crucial car la recherche est basée sur des numéros de table, et passer un type incorrect pourrait conduire à des comportements imprévus ou des erreurs.
 
