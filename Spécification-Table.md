@@ -72,3 +72,5 @@ Auteur : Gaetan Leplae
 
 **PRE** : new_capaciteTable == 2 ,4 ,15 and int
 **POST** : ajouter un noouveau nombre de personnne a une table dans l'instance
+***
+Lien vers le code de la classe Table [ici](https://github.com/IchikyOtsu/appMondial/blob/Wei/utils/classes/table.py)
