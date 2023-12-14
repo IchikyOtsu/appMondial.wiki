@@ -6,3 +6,4 @@
 [Liens du wiki](https://github.com/IchikyOtsu/appMondial/wiki/Specification-(Hugo-Neut))
 
 ## Gaetan
+[Lien du wiki](https://github.com/IchikyOtsu/appMondial/wiki/Spécification-Table)
