@@ -27,3 +27,9 @@ Pour tester la méthode affichage de la classe `ReservationManager`, qui est con
 j'ai donc utilisé : 
 * `from unittest.mock import patch`
 * `from io import StringIO`
+
+* @patch('sys.stdout', new_callable=StringIO): Je capture la sortie imprimée
+
+* expected_output: Cette chaîne représente la sortie attendue lors du test.
+
+* assertEqual: Je compare
