@@ -17,4 +17,13 @@ Tout mes test n'ont pas "réussi", en essayant toute sorte de manipulation avec 
 
 Malgré tout le coverage de ReservationManager est à 96% cela indique que la majorité de votre code dans reservationManager.py est couverte par des tests unitaires.
 
-Le pourcentage restant viennent d'une méthode que j'ai oublié de tester, affichage().
+Les pourcentages restant viennent d'une méthode que j'ai oublié de tester, affichage().
+
+J'ai utilisé plusieurs commandes : La commande `python3 -m coverage run test_main.py` qui sert à exécuter les tests unitaires tout en collectant des données sur la couverture de code. 
+
+## Test de l'affichage : 
+Pour tester la méthode affichage de la classe `ReservationManager`, qui est conçue pour afficher les réservations, on doit vérifier si les sorties attendues sont correctement imprimées sur la console. Cependant, tester les fonctions qui impriment sur la console peut être un peu délicat, car cela nécessite de capturer les sorties imprimées. 
+
+j'ai donc utilisé : 
+* `from unittest.mock import patch`
+* `from io import StringIO`
