@@ -21,6 +21,9 @@ Les pourcentages restant viennent d'une méthode que j'ai oublié de tester, aff
 
 J'ai utilisé plusieurs commandes : La commande `python3 -m coverage run test_main.py` qui sert à exécuter les tests unitaires tout en collectant des données sur la couverture de code. 
 
+`python3 -m coverage report` qui donne un cours rapport de tout les test avec les Stmts (déclarations), les Miss (déclaration non utilisée) et enfin cover qui envoie le pourcentage du code executé.
+
+`python -m coverage html` lui ce charge de faire un rapport en HTML beaucoup plus complet.
 ## Test de l'affichage : 
 Pour tester la méthode affichage de la classe `ReservationManager`, qui est conçue pour afficher les réservations, on doit vérifier si les sorties attendues sont correctement imprimées sur la console. Cependant, tester les fonctions qui impriment sur la console peut être un peu délicat, car cela nécessite de capturer les sorties imprimées. 
 
