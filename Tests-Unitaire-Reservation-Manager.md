@@ -9,4 +9,4 @@
 ### Liens vers test_reservationManager.py
 [Cliquez ici pour le fichier de test](https://github.com/IchikyOtsu/appMondial/blob/Wei/test/test_ReservationManager.py)
 
-le test_main.py [ici](https://github.com/IchikyOtsu/appMondial/blob/Wei/test_main.py), il permet de lancer tout les fichier de test en une seule execution. Lors de mes test il me servait uniquement pour mon fichier de test de réservation manager.
+le test_main.py [cliquez ici](https://github.com/IchikyOtsu/appMondial/blob/Wei/test_main.py), il permet de lancer tout les fichier de test en une seule execution. Lors de mes test il me servait uniquement pour mon fichier de test de réservation manager.
