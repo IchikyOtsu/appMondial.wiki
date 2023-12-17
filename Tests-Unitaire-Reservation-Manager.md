@@ -43,4 +43,4 @@ j'ai donc utilisé :
 
 ## Deuxième Coverage et explications
 
-https://ephec-my.sharepoint.com/:v:/g/personal/he202194_students_ephec_be/EWS8tV7KG91MkzmcyHysaXsBP3P5ZLaXOnZ9S0W2ZbQ-kw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=GVzCS2
+[Liens vers la vidéo explicative](https://ephec-my.sharepoint.com/:v:/g/personal/he202194_students_ephec_be/EWS8tV7KG91MkzmcyHysaXsBP3P5ZLaXOnZ9S0W2ZbQ-kw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=GVzCS2)
