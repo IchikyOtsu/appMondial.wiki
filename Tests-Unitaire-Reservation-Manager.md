@@ -21,7 +21,7 @@ Les pourcentages restant viennent d'une méthode que j'ai oublié de tester, aff
 
 J'ai utilisé plusieurs commandes : La commande `python3 -m coverage run test_main.py` qui sert à exécuter les tests unitaires tout en collectant des données sur la couverture de code. 
 
-`python3 -m coverage report` qui donne un cours rapport de tout les test avec les Stmts (déclarations), les Miss (déclaration non utilisée) et enfin cover qui envoie le pourcentage du code executé.
+`python3 -m coverage report` qui donne un court rapport de tout les test avec les Stmts (déclarations), les Miss (déclaration non utilisée) et enfin cover qui envoie le pourcentage du code executé.
 
 `python -m coverage html` lui ce charge de faire un rapport en HTML beaucoup plus complet.
 ## Test de l'affichage : 
