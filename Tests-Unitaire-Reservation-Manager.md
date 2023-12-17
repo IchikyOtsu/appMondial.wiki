@@ -17,4 +17,4 @@ Tout mes test n'ont pas "réussi", en essayant toute sorte de manipulation avec 
 
 Malgré tout le coverage de ReservationManager est à 96% cela indique que la majorité de votre code dans reservationManager.py est couverte par des tests unitaires.
 
-Les %restant viennent d'une méthode que j'ai oublié de tester, affichage().
+Le pourcentage restant viennent d'une méthode que j'ai oublié de tester, affichage().
