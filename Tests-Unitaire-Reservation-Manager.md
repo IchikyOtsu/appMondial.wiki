@@ -10,3 +10,11 @@
 [Cliquez ici pour le fichier de test](https://github.com/IchikyOtsu/appMondial/blob/Wei/test/test_ReservationManager.py)
 
 le test_main.py [cliquez ici](https://github.com/IchikyOtsu/appMondial/blob/Wei/test_main.py), il permet de lancer tout les fichier de test en une seule execution. Lors de mes test il me servait uniquement pour mon fichier test_ReservationManager.py.
+
+## Bilan du premier coverage
+
+Tout mes test n'ont pas "réussi", en essayant toute sorte de manipulation avec mes méthodes j'ai observé que certaines vérification devaient être ajoutée. Comme vérifier si une réservation n'existe pas déjà dans addReservation, etc...
+
+Malgré tout le coverage de ReservationManager est à 96% cela indique que la majorité de votre code dans reservationManager.py est couverte par des tests unitaires.
+
+Les %restant viennent d'une méthode que j'ai oublié de tester, affichage().
