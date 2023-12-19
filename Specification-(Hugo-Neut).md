@@ -8,17 +8,17 @@ Signature: __init__(self, nom : str , telNum, numTable, dateHeure, idCuisine, pm
 
 Description: initialisation d'une Reservation
 
-PRE :
-* le nom doit être une chaine de caractère
-* le numéro de téléphone (telNum) doit être une chaine de caractère
-* le numéro de Table doit être un chiffre strictement plus grand que 0
-* l'identification du type cuisine doit être égale a eu , azy , af , an , VIP ou as
-* pmr doit être un chiffre plus grand ou égale a 0
-* bb doit être un chiffre plus grand ou égale a 0
-* le nombre de Client doit être un chiffre plus grand ou égal a 1
-* l'identification de la Reservation doit être un strictement plus grand que 0
+PRE :--
+POST : création d'une nouvelle instance Reservation 
+* raise TypeError si le nom n'est pas une chaine de caractère
+* raise TypeError si le numéro de téléphone n'est pas une chaine de caractère
+* raise ValueError si le numéro de table n'est pas uun chiifre strictement plus grand que 0
+* raise ValueError si l'id du type de cuisine n'est pas égale a eu,azy,af,an,as ou VIP
+* raise ValueError si le nombre de pmr n'est pas un chiffre plus grand ou égal a 0
+* raise ValueError si le nombre de bb n'est pas un chiffre plus grand ou égal a 0
+* raise ValueError si le nombre de Client n'est pas un chiffre strictement plus grand que 0
+* raise ValueError si l'id de reservation n'est pas un chiffre plus grand ou égale a 0
 
-POST : création d'une nouvelle instance Reservation
 
 ## __str__
 
@@ -53,16 +53,14 @@ PRE: --
 
 POST:
 * modification de l'id de Reservation de l'instance
-* raise TypeError si new_id_res n'est pas un chiffre
 * raise ValueError si new_id_res n'est pas un chiffre strictement plus grand que 0
 
 ## telNum.setter
 
 Signature : telNum(self,new_telNum)
 
-Description : 
-* modification du numéro de téléphone de l'instance
-* raise TypeError si le numero de téléphone n'est pas une chaine de caractère 
+Description : modification du numéro de téléphone 
+ 
 
 PRE: --
 
@@ -81,7 +79,6 @@ PRE: --
 
 POST: 
 * modification du numéro de table de l'instance
-* raise TypeError si le numéro de table n'est pas un chiffre
 * raise ValueError si le numéro de table n'est pas un chiffre strictement plus grand que 0
 
 ## nbrClient.setter
@@ -94,7 +91,6 @@ PRE: --
 
 POST: 
 * modification du nombre de client de l'instance
-* raise TypeError si le nombre de client n'est pas un chiffre
 * raise ValueError si le nombre de client n'est pas un chiffre plus grand ou égal a 1
 
 ## idCuisine.setter
@@ -107,7 +103,6 @@ PRE: --
 
 POST:
 * modification de l'identification du type de cuisine de l'instance
-* raise TypeError si l' identification du type de cusine n'est pas une chaine de caractère
 * raise ValueError si l'id du type de cuisine n'est pas égal a eu, azy, af, VIP, an ou as
 
 
@@ -121,7 +116,6 @@ PRE: --
 
 POST: 
 * modification du nombre de pmr de l'instance
-* raise TypeError si le nombre de pmr n'est pas un chiffre
 * raise ValueError si le nombre de pmr n'est pas un chiffre plus grand ou égal à 0
 
 ## bb.setter
@@ -134,7 +128,9 @@ PRE: --
 
 POST:  
 * modification du nombre de bb de l'instance
-* raise TypeError si le nombre de bb n'est pas un chiffre
 * raise ValueError si le nombre de bb n'est pas un chiffre plus grand ou égal à 0
+
+
+[class Reservation](https://github.com/IchikyOtsu/appMondial/blob/Wei/utils/classes/reservation.py)
 
 
