@@ -9,6 +9,7 @@ Signature: __init__(self, nom : str , telNum, numTable, dateHeure, idCuisine, pm
 Description: initialisation d'une Reservation
 
 PRE :--
+
 POST : création d'une nouvelle instance Reservation 
 * raise TypeError si le nom n'est pas une chaine de caractère
 * raise TypeError si le numéro de téléphone n'est pas une chaine de caractère
