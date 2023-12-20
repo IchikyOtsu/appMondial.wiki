@@ -9,7 +9,7 @@ La classe `TableManager` gère une collection de tables et fournit des méthodes
 ### Méthodes testées
 
 #### `test_init`
-- Vérifie si l'attribut `tables` est initialisé vide lors de la création d'une instance de `TableManager`.
+- Vérifie si l'attribut `tables` est initialisé à vide lors de la création d'une instance de `TableManager`.
 - Vérifie que l'attribut `tables` ne contient pas de contenu lors de son initialisation.
 
 #### `test_addTable`
