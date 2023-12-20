@@ -35,3 +35,8 @@ La classe `TableManager` gère une collection de tables et fournit des méthodes
 ### Exécution des Tests
 
 Pour exécuter ces tests, lancez `unittest.main()` depuis le fichier contenant ces tests.
+
+***
+[Lien vers les tests](https://github.com/IchikyOtsu/appMondial/blob/Wei/test/test_tableManager.py)
+[Voici le lien qui mène à la classe tableManager](https://github.com/IchikyOtsu/appMondial/blob/Wei/utils/classes/tableManager.py)
+[Voici le lien qui mène à l'excel contenant les valeurs à tester](https://ephec-my.sharepoint.com/:x:/r/personal/he202225_students_ephec_be/_layouts/15/Doc.aspx?sourcedoc=%7B5144D39B-DA3D-406D-AFC4-77B76B465043%7D&file=excel.xlsx&action=default&mobileredirect=true)
