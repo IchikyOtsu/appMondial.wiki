@@ -4,7 +4,7 @@ Ce dépôt contient une série de tests unitaires pour vérifier le bon fonction
 
 ### Description
 
-La classe `TableManager` gère une collection de tables et fournit des méthodes pour manipuler ces tables, telles que `addTable`, `removeTable`, `findTableWithNumber`, `to_json`, et `from_json`. Le test coverage couvre 94% de la classe. Les 6% restants sont dus aux test sur l'affichage. Elles peuvent être effectuées avec StringIO mais comme elle ne nous est pas utile j'ai pris la décision de ne pas la tester. 
+La classe `TableManager` gère une collection de tables et fournit des méthodes pour manipuler ces tables, telles que `addTable`, `removeTable`, `findTableWithNumber`, `to_json`, et `from_json`. Le test coverage couvre 94% de la classe. Les 6% restants sont dus aux tests sur l'affichage. Elles peuvent être effectuées avec StringIO mais comme elle ne nous est pas utile j'ai pris la décision de ne pas la tester. 
 
 ### Méthodes testées
 
