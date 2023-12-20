@@ -30,9 +30,7 @@ La classe `TableManager` gère une collection de tables et fournit des méthodes
 #### `test_from_json`
 - Vérifie la reconstruction d'un `TableManager` à partir de données JSON.
 
-<!-- #### `test_afficher_table` (Commenté)
-- Vérifie l'affichage des tables dans la sortie standard.
-- Utilise `StringIO` pour capturer la sortie et vérifier si elle correspond à la sortie attendue. -->
+
 
 ### Exécution des Tests
 
