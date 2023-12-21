@@ -48,6 +48,7 @@ eel.start('main.html')  # Lance l'interface utilisateur
 
 ## Notre utilisation 
 Liens de notre dossier [Web](https://github.com/IchikyOtsu/appMondial/tree/Wei/web)
+
 Liens de notre [main.py à la ligne de l'utilisation de Eel](https://github.com/IchikyOtsu/appMondial/blob/Wei/main.py#L18)
 
 ## Ressources supplémentaires
