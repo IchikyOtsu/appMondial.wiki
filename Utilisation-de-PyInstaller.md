@@ -12,5 +12,6 @@ Nous avons choisi d'utiliser Eel pour sa facilité d'utilisation et les avantage
 
 ```shell
 python -m eel [le_script_main] [le_dossier_web]
+```
 
 [Lien vers notre main exécutable (sous macOS il ne s'agit pas d'un .exe !)](https://github.com/IchikyOtsu/appMondial/tree/Wei/dist/main)
